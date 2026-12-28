@@ -1,0 +1,9 @@
+@font-face{font-family:'RD Inter';font-weight:400;src:url('../assets/fonts/inter-400.woff') format('woff')}
+@font-face{font-family:'RD Inter';font-weight:500;src:url('../assets/fonts/inter-500.woff') format('woff')}
+@font-face{font-family:'RD Inter';font-weight:600;src:url('../assets/fonts/inter-600.woff') format('woff')}
+@font-face{font-family:'RD Inter';font-weight:700;src:url('../assets/fonts/inter-700.woff') format('woff')}
+@font-face{font-family:'RD Serif';font-weight:400;src:url('../assets/fonts/crimson-400.woff') format('woff')}
+@font-face{font-family:'RD Serif';font-weight:600 700;src:url('../assets/fonts/crimson-600.woff') format('woff')}
+@font-face{font-family:'RD Sans';font-weight:100 900;src:url('../assets/fonts/dmsans-var.woff') format('woff')}
+@font-face{font-family:'RD Mono';font-weight:400;src:url('../assets/fonts/mono-400.woff') format('woff')}
+@font-face{font-family:'RD Mono';font-weight:600 700;src:url('../assets/fonts/mono-700.woff') format('woff')}

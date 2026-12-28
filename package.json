@@ -1,0 +1,29 @@
+{
+  "name": "recibo-digital",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/sw.mjs",
+    "preview": "vite preview",
+    "build:esbuild": "node scripts/build-esbuild.mjs",
+    "build:single": "node scripts/single.mjs"
+  },
+  "dependencies": {
+    "html-to-image": "1.11.13",
+    "jszip": "3.10.1",
+    "pdf-lib": "1.17.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-icons": "5.7.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5",
+    "esbuild": "0.28.2",
+    "typescript": "^5.9",
+    "vite": "^7"
+  }
+}
