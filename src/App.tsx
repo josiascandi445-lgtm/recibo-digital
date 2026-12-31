@@ -3,6 +3,8 @@ import { LuWifi, LuWifiOff, LuX } from 'react-icons/lu';
 import logo from './assets/logo.png';
 import { Editor } from './components/Editor';
 import { Landing } from './components/Landing';
+import { Paused } from './components/Paused';
+import { paused } from './pause.json';
 
 function Connection() {
   const [online, setOnline] = useState(navigator.onLine);
@@ -50,7 +52,12 @@ class Boundary extends Component<{ children: ReactNode }, { failed: boolean }> {
   }
 }
 
+// Interruptor da pausa: src/pause.json. Em pausa, todas as rotas mostram a mesma página.
 export function App() {
+  return paused ? <Boundary><Paused /></Boundary> : <ActiveApp />;
+}
+
+function ActiveApp() {
   const [route, setRoute] = useState(location.hash);
   useEffect(() => {
     const on = () => { setRoute(location.hash); window.scrollTo(0, 0); };
